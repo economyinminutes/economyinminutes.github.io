@@ -58,6 +58,11 @@ h1 span{color:light-dark(#0090b0,#14e3f2)}
 .verdict{font-size:clamp(20px,3vw,26px);font-weight:800;line-height:1.4;margin:18px 0 6px;text-wrap:balance}
 .verdict b{color:#ef7d16}
 .small{color:var(--mut);font-size:14px;margin:0 0 26px}
+.cta{margin:6px 0 26px;background:linear-gradient(135deg,#0a1150,#16207a);border:2px solid var(--cy);border-radius:20px;padding:18px;text-align:center;color:#fff;box-shadow:0 0 20px rgba(20,227,242,.25)}
+.cta p{margin:0 0 12px;font-size:clamp(18px,2.6vw,22px);font-weight:800}
+.cta .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.cta a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:800;padding:11px 20px;border-radius:999px;min-height:48px;font-size:17px}
+.cta .s{background:#ff1f1f;color:#fff}.cta .w{background:#fff;color:#0a1150}
 footer{background:var(--navy);color:#9fb0d8;font-size:14px;text-align:center;padding:16px}
 footer a{color:var(--cy)}
 </style>
@@ -67,6 +72,8 @@ footer a{color:var(--cy)}
  </div>
  <p class="verdict" id="v" aria-live="polite"></p>
  <p class="small">أرقام تقريبية بنفس حسبة حلقة «تستثمر إزاي في 2027؟». ده تحليل لِلّي حصل، مش توصية استثمارية.</p>
+ <div class="cta"><p>عجبتك الأداة؟ اشترك علشان توصلك الأدوات والحلقات الجاية 👇</p>
+  <div class="row"><a class="s" href="https://www.youtube.com/@EconomyInMinutes?sub_confirmation=1" target="_blank" rel="noopener">🔔 اشترك في القناة</a><a class="w" href="https://www.youtube.com/@EconomyInMinutes/videos" target="_blank" rel="noopener">▶️ اتفرج على الحلقات واعمل لايك</a></div></div>
 </main>
 <footer>Economy in Minutes · اقتصاد في دقائق · <a href="https://www.youtube.com/@EconomyInMinutes" target="_blank" rel="noopener">youtube.com/@EconomyInMinutes</a></footer>
 <script>
@@ -121,5 +128,6 @@ const ro=new ResizeObserver(draw);ro.observe(s);
 draw();
 }
 </script>
+<script data-goatcounter="https://economyinminutes.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
